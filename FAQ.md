@@ -19,5 +19,5 @@ The following are the frequently asked questions about PostIT
 **Q: Who can see my messages?**
 > Every member of your group can see your message.
 
-**Q: Can I deactivate my account if I'm no longer interested?**
-> There is currently no option to deactivate your account. However, if you want to deactivate your account, you can send an email to `chuks.opia@andela.com`.
+**Q: Can I deactivate my account if I'm no longer interested in using PostIT?**
+> There is currently no option to deactivate your account. However, if you want to deactivate your account, you can send an email to `chuks.opia@andela.com` to have it deactivated.
