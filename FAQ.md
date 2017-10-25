@@ -1,0 +1,1 @@
+The following are the frequently asked questions about PostIT
